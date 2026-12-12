@@ -1,5 +1,5 @@
 title: GenAI Coach
-description: Open, people-first AI education platform. Learn responsibly, build ethically, and shape the future of artificial intelligence.
+description: Stefano Vincenti helps organisations put generative AI and AI agents to work in practice, with people at the centre. Advisory, training and hands-on building.
 url: https://genai-coach.github.io
 baseurl: /ai
 
@@ -15,7 +15,7 @@ plugins:
 
 # Enhanced SEO settings
 lang: en_US
-author: GenAI Coach
+author: Stefano Vincenti
 logo: /assets/images/social-card.svg
 image: /assets/images/social-card.svg
 
@@ -34,8 +34,8 @@ social:
     - https://github.com/genai-coach/ai
     
 # Website metadata
-tagline: "Open, People-First AI Education"
-keywords: "AI education, machine learning, artificial intelligence, ethics, responsible AI, AI training, AI consulting, AI safety, machine learning engineering, deep learning, natural language processing, computer vision, AI governance, algorithmic fairness, human-AI interaction"
+tagline: "AI and AI agents in practice, with people at the centre"
+keywords: "fractional Chief AI Officer, AI advisory, AI agents, generative AI, AI training, Microsoft 365 Copilot, Copilot Studio, Claude, EU AI Act, AI governance"
 
 # SEO defaults for pages
 defaults:
@@ -45,7 +45,7 @@ defaults:
     values:
       layout: "default"
       image: /assets/images/social-card.svg
-      author: GenAI Coach
+      author: Stefano Vincenti
       
 # LLM and AI-specific metadata
 ai_content_type: "educational"

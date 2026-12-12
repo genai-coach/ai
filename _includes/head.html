@@ -18,7 +18,7 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:image" content="{{ '/assets/images/social-card.svg' | absolute_url }}">
-  <meta property="og:image:alt" content="GenAI Coach - Open, People-First AI Education Platform">
+  <meta property="og:image:alt" content="GenAI Coach: AI and AI agents in practice, by Stefano Vincenti">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
@@ -27,7 +27,7 @@
   <meta name="twitter:title" content="{{ page.title | default: site.title }}">
   <meta name="twitter:description" content="{{ page.description | default: site.description }}">
   <meta name="twitter:image" content="{{ '/assets/images/social-card.svg' | absolute_url }}">
-  <meta name="twitter:image:alt" content="GenAI Coach - Open, People-First AI Education Platform">
+  <meta name="twitter:image:alt" content="GenAI Coach: AI and AI agents in practice, by Stefano Vincenti">
   <meta name="twitter:site" content="@genaicoach">
   <meta name="twitter:creator" content="@genaicoach">
   
@@ -35,7 +35,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="googlebot" content="index, follow">
   <meta name="bingbot" content="index, follow">
-  <meta name="author" content="GenAI Coach">
+  <meta name="author" content="Stefano Vincenti">
   <meta name="language" content="en">
   <meta name="coverage" content="worldwide">
   <meta name="distribution" content="global">
@@ -77,91 +77,30 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
+    "@type": "ProfessionalService",
     "name": "{{ site.title }}",
-    "alternateName": "GenAI Coach",
     "description": "{{ site.description }}",
-    "url": "{{ site.url }}{{ site.baseurl }}",
-    "logo": "{{ '/assets/images/social-card.svg' | absolute_url }}",
-    "foundingDate": "2024",
-    "areaServed": "Worldwide",
-    "educationalCredentialAwarded": "AI Education Certificates",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "AI Education Programs",
-      "itemListElement": [
-        {
-          "@type": "Course",
-          "name": "Responsible AI Development",
-          "description": "Learn ethical AI development practices and responsible machine learning"
-        },
-        {
-          "@type": "Course", 
-          "name": "AI Fundamentals",
-          "description": "Comprehensive introduction to artificial intelligence and machine learning concepts"
-        },
-        {
-          "@type": "Course",
-          "name": "Lær at bruge AI-agenter",
-          "description": "Professional development program from IT University focusing on practical AI agent implementation for modern businesses",
-          "provider": {
-            "@type": "EducationalOrganization",
-            "name": "IT University of Copenhagen"
-          }
-        }
+    "url": "{{ site.url }}{{ site.baseurl }}/",
+    "areaServed": ["Denmark", "Europe"],
+    "founder": {
+      "@type": "Person",
+      "name": "Stefano Vincenti",
+      "jobTitle": "Fractional Chief AI Officer",
+      "affiliation": [
+        {"@type": "CollegeOrUniversity", "name": "IT University of Copenhagen"},
+        {"@type": "Organization", "name": "DIS Study Abroad"},
+        {"@type": "Organization", "name": "TryZone", "url": "https://tryzone.dk/"},
+        {"@type": "Organization", "name": "BotTellMe", "url": "https://bottellme.com/"}
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/stefanovincenti/",
+        "https://aitrainer.dk/",
+        "https://stefanovincenti.substack.com/"
       ]
     },
-    "knowsAbout": [
-      "Artificial Intelligence", 
-      "Machine Learning", 
-      "AI Education", 
-      "AI Ethics", 
-      "Technology Training",
-      "Responsible AI",
-      "AI Safety",
-      "Machine Learning Engineering",
-      "Natural Language Processing",
-      "Computer Vision",
-      "Deep Learning",
-      "AI Governance",
-      "Algorithmic Fairness",
-      "Human-AI Interaction"
-    ],
-    "teaches": [
-      "AI Development",
-      "Machine Learning Fundamentals", 
-      "Ethical AI Practices",
-      "AI Safety Principles",
-      "Responsible AI Implementation",
-      "AI Bias Mitigation",
-      "AI Transparency",
-      "AI Accountability"
-    ],
-    "audience": {
-      "@type": "Audience",
-      "audienceType": ["Students", "Professionals", "Researchers", "Developers", "AI Practitioners", "Technology Leaders"]
-    },
-    "sameAs": [
-      "https://github.com/genai-coach/ai"{% if site.twitter.username %},
-      "https://twitter.com/{{ site.twitter.username }}"{% endif %}
-    ],
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "contactType": "General Inquiry",
-      "email": "vinc@itu.dk"
-    },
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "{{ site.url }}{{ site.baseurl }}"
-    },
-    "potentialAction": {
-      "@type": "EducateAction",
-      "target": "{{ site.url }}{{ site.baseurl }}",
-      "object": {
-        "@type": "Course",
-        "name": "AI Education and Ethics Training"
-      }
-    }
+    "knowsAbout": ["Generative AI", "AI agents", "AI governance", "EU AI Act", "Microsoft 365 Copilot", "Copilot Studio", "Claude", "AI training"],
+    "sameAs": ["https://github.com/genai-coach/ai"],
+    "email": "vinc@itu.dk"
   }
   </script>
   
@@ -176,10 +115,9 @@
     "url": "{{ site.url }}{{ site.baseurl }}",
     "about": {
       "@type": "Thing",
-      "name": "Artificial Intelligence Education",
-      "description": "Comprehensive AI education platform focusing on ethical and responsible AI development"
+      "name": "Generative AI and AI agents in practice"
     },
-    "keywords": "AI education, machine learning, artificial intelligence, ethics, responsible AI, AI training, AI consulting, AI safety, machine learning engineering",
+    "keywords": "{{ site.keywords }}",
     "inLanguage": "en-US",
     "copyrightHolder": {
       "@type": "Organization",
@@ -192,11 +130,6 @@
         "@type": "ImageObject",
         "url": "{{ '/assets/images/social-card.svg' | absolute_url }}"
       }
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "{{ site.url }}{{ site.baseurl }}/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
     }
   }
   </script>

@@ -1,162 +1,142 @@
 ---
 layout: default
 title: "GenAI Coach"
-description: "Open, people-first AI education platform. Learn responsibly, build ethically, and shape the future of artificial intelligence."
+description: "Stefano Vincenti helps organisations put generative AI and AI agents to work in practice, with people at the centre. Advisory, training and hands-on building."
 ---
 
-<!-- Hero Section -->
-<section class="hero" role="banner">
+<section class="hero">
   <div class="container">
     <div class="hero-content">
-      <h1>
-        Transform Your Business with Human-centered AI
-      </h1>
+      <h1>Put AI and AI agents to work, with people at the centre</h1>
       <p class="hero-lead">
-        Expert AI consulting and hands-on education with a people-first philosophy. 
-        Navigate AI complexity, build ethical solutions, and achieve measurable business impact.
+        GenAI Coach is the English-language home of Stefano Vincenti's work on generative AI and AI agents.
+        Advisory for leadership teams, hands-on training for the people who do the work, and help getting pilots into production.
       </p>
       <div class="hero-actions">
-        <a href="/ai/services" class="btn btn-primary" aria-label="Explore AI consulting and transformation services">Get AI Consulting</a>
-        <a href="/ai/courses" class="btn btn-secondary" aria-label="Start your AI learning journey with our courses">Start Learning</a>
+        <a href="{{ '/services/' | relative_url }}" class="btn btn-primary">How I can help</a>
+        <a href="{{ '/courses/' | relative_url }}" class="btn btn-secondary">Courses and workshops</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Key Areas Section -->
-<section class="section" role="main">
-  <div class="container">
-    <header class="section-header">
-      <h2 class="section-title">AI Solutions That Drive Results</h2>
-      <p class="section-subtitle">
-        From strategic consulting to hands-on implementation, helping businesses achieve measurable AI success
-      </p>
-    </header>
-    
-    <div class="card-grid">
-      <article class="card">
-        <div class="card-icon" aria-hidden="true">🎯</div>
-        <h3 class="card-title">AI Strategy & Consulting</h3>
-        <p class="card-description">
-          Navigate AI complexity with expert guidance. Strategic roadmaps, project management, 
-          and implementation support for sustainable AI transformation.
-        </p>
-        <a href="/ai/services" class="card-link">Explore Services</a>
-      </article>
-      
-      <article class="card">
-        <div class="card-icon" aria-hidden="true">🛠️</div>
-        <h3 class="card-title">No-Code AI Development</h3>
-        <p class="card-description">
-          Build powerful AI agents and automation without coding. Using n8n, Make.com, 
-          Flowise, and modern RAG tools for immediate business impact.
-        </p>
-        <a href="/ai/projects" class="card-link">See Projects</a>
-      </article>
-      
-      <article class="card">
-        <div class="card-icon" aria-hidden="true">🎓</div>
-        <h3 class="card-title">AI ProductLab Platform</h3>
-        <p class="card-description">
-          Interactive learning with personalized paths, AI assistants, and practical labs. 
-          From prompt engineering to business case generation.
-        </p>
-        <a href="/ai/courses" class="card-link">Start Learning</a>
-      </article>
-      
-      <article class="card">
-        <div class="card-icon" aria-hidden="true">🌐</div>
-        <h3 class="card-title">International Expertise</h3>
-        <p class="card-description">
-          Proven success across Denmark, Netherlands, India, UK, USA, and Italy. 
-          Industry experience from FinTech to Healthcare, Retail to Energy.
-        </p>
-        <a href="/ai/about" class="card-link">Learn More</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Business Impact Section -->
 <section class="section">
   <div class="container">
     <header class="section-header">
-      <h2 class="section-title">Proven Business Impact</h2>
+      <h2 class="section-title">What I help with</h2>
       <p class="section-subtitle">
-        Our clients achieve measurable results through practical AI implementation
+        Most organisations already have the licences. What is missing is someone who owns the whole picture and gets the tools into daily work.
       </p>
     </header>
-    
+
     <div class="card-grid">
       <article class="card">
-        <div class="card-icon" aria-hidden="true">📈</div>
-        <h3 class="card-title">+25% Revenue Growth</h3>
+        <h3 class="card-title">AI readiness and upskilling</h3>
         <p class="card-description">
-          Year-over-year revenue increases through AI-powered optimization and automation
+          Role-based programmes built on your own workflows and data, 70–80 percent hands-on.
+          From the first prompt to your own AI agents, with the AI literacy documentation the EU AI Act has required since 2 February 2025.
         </p>
+        <a href="{{ '/courses/' | relative_url }}" class="card-link">Courses and workshops</a>
       </article>
-      
+
       <article class="card">
-        <div class="card-icon" aria-hidden="true">💰</div>
-        <h3 class="card-title">-30% Operational Costs</h3>
+        <h3 class="card-title">AI strategy and governance</h3>
         <p class="card-description">
-          Cost reduction within 12 months through intelligent process automation
+          As a fractional Chief AI Officer I sit at the table where priorities are set.
+          Roadmap, roles, decision rights, risk assessment and policies that match the EU AI Act and GDPR.
         </p>
+        <a href="{{ '/services/' | relative_url }}" class="card-link">Advisory</a>
       </article>
-      
+
       <article class="card">
-        <div class="card-icon" aria-hidden="true">⚡</div>
-        <h3 class="card-title">+200% Productivity</h3>
+        <h3 class="card-title">AI architecture and execution</h3>
         <p class="card-description">
-          Output gains per full-time employee through AI tool integration
+          The pilots work, but they never reach production. Independent advice on architecture, platform choice and operations,
+          typically in the Microsoft ecosystem, so you keep control from pilot to production.
         </p>
-      </article>
-      
-      <article class="card">
-        <div class="card-icon" aria-hidden="true">🎯</div>
-        <h3 class="card-title">90%+ Adoption Rate</h3>
-        <p class="card-description">
-          AI tool adoption across teams within 6 months of implementation
-        </p>
+        <a href="{{ '/services/' | relative_url }}#ai-architecture-and-platform" class="card-link">Architecture</a>
       </article>
     </div>
   </div>
 </section>
 
-<!-- Quick Start Section -->
+<section class="section">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">Three ways to work with me</h2>
+      <p class="section-subtitle">
+        Depending on the job, I work through one of three companies. Same person, same approach.
+      </p>
+    </header>
+
+    <div class="card-grid">
+      <article class="card">
+        <h3 class="card-title">TryZone</h3>
+        <p class="card-description">
+          A network of senior consultants in leadership, collaboration and organisational change, where I am a partner.
+          For larger change programmes where AI has to fit into new ways of working.
+        </p>
+        <a href="https://tryzone.dk/" class="card-link" target="_blank" rel="noopener">tryzone.dk</a>
+      </article>
+
+      <article class="card">
+        <h3 class="card-title">BotTellMe</h3>
+        <p class="card-description">
+          AI advisory and custom solutions, which I co-founded in 2023. Chatbots built on your own knowledge, with data kept in the EU,
+          and rapid prototypes you can test with real users.
+        </p>
+        <a href="https://bottellme.com/" class="card-link" target="_blank" rel="noopener">bottellme.com</a>
+      </article>
+
+      <article class="card">
+        <h3 class="card-title">aitrainer.dk</h3>
+        <p class="card-description">
+          My Danish-language site for courses, workshops and free tools: a guide to European AI tools, an AI maturity check and an AI scorecard.
+        </p>
+        <a href="https://aitrainer.dk/" class="card-link" target="_blank" rel="noopener">aitrainer.dk</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-title">How I work</h2>
+    </header>
+
+    <div class="card-grid">
+      <article class="card">
+        <h3 class="card-title">Your business is the starting point</h3>
+        <p class="card-description">Your priorities, your workflows, your data. No copied playbooks.</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">You own the change</h3>
+        <p class="card-description">I advise, support and challenge. The capability stays with you when I leave.</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">Hands-on from day one</h3>
+        <p class="card-description">Leaders and teams try the tools on their own tasks. Plans come after people have felt what works.</p>
+      </article>
+      <article class="card">
+        <h3 class="card-title">Human in the loop</h3>
+        <p class="card-description">Judgement, quality and accountability stay with people. AI agents get owners, rights and reviews like any other identity.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="container-narrow">
     <header class="section-header">
-      <h2 class="section-title">Ready to Get Started?</h2>
+      <h2 class="section-title">Let's talk</h2>
       <p class="section-subtitle">
-        Begin your AI transformation journey today
+        Tell me briefly where you are with AI, and we will find the right first step.
       </p>
     </header>
-    
-    <div class="card-grid">
-      <article class="card">
-        <h3 class="card-title">🚀 Business Consultation</h3>
-        <p class="card-description">
-          Schedule a strategic consultation to explore AI opportunities for your organization.
-        </p>
-        <a href="mailto:vinc@itu.dk" class="btn btn-primary">Book Consultation</a>
-      </article>
-      
-      <article class="card">
-        <h3 class="card-title">🎓 Educational Resources</h3>
-        <p class="card-description">
-          Access courses, workshops, and the AI ProductLab platform for hands-on learning.
-        </p>
-        <a href="/ai/courses" class="btn btn-secondary">Start Learning</a>
-      </article>
-      
-      <article class="card">
-        <h3 class="card-title">🎯 Agentic Live</h3>
-        <p class="card-description">
-          Join bi-weekly sessions, webinars, and 1:1 coaching for agentic AI development. Available in Danish, English, and Italian.
-        </p>
-        <a href="/ai/agentic-live" class="btn btn-secondary">Join Sessions</a>
-      </article>
+    <div class="hero-actions">
+      <a href="mailto:vinc@itu.dk" class="btn btn-primary">Write to me</a>
+      <a href="https://www.linkedin.com/in/stefanovincenti/" class="btn btn-secondary" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
 </section>

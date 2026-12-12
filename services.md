@@ -2,148 +2,81 @@
 layout: page
 title: Services
 permalink: /services/
-description: "Expert AI consulting and professional services. Navigate AI complexity, accelerate digital product development, and achieve measurable business impact with ethical AI solutions."
-keywords: "AI consulting, AI services, artificial intelligence consulting, business AI transformation, AI strategy, AI implementation"
+description: "Fractional Chief AI Officer, leadership workshops, AI training and AI architecture. Advisory from Stefano Vincenti, anchored in your business priorities."
+keywords: "fractional Chief AI Officer, AI advisory, AI governance, EU AI Act, AI training, Copilot Studio, Agent 365, AI architecture"
 ---
 
-# AI Consulting & Professional Services
+Everything I do starts from your business priorities and aims at safe use of AI from pilot to production. Most clients start with one of the services below and add the others as they go.
 
-Navigate AI complexity and accelerate your digital product development with expert guidance and hands-on implementation.
+## Fractional Chief AI Officer
 
-## Core Services
+An AI leader in your management team, without a full-time hire.
 
-### AI Strategy & Implementation
-- **AI Strategy Development**: Navigate AI complexity with strategic roadmaps tailored to your business
-- **AI Project Management**: End-to-end project leadership from concept to deployment
-- **Digital Product Development**: Build AI-powered products that solve real business problems
+Most organisations have the licences. What is missing is someone who owns the whole picture. I step in as your part-time Chief AI Officer, sit at the table where priorities are set, and make sure the AI work is tied to what the business needs to achieve.
 
-### Technical Expertise
-- **Prompt Engineering for LLMs**: Optimize AI interactions for maximum effectiveness
-- **Generative AI Tools**: Leverage cutting-edge AI tools including ChatGPT, Mistral, Gemini, and Claude
-- **RAG Implementation**: Build intelligent retrieval systems using Ollama, Python, and Flowise
-- **Low-Code AI Solutions**: Rapid development with n8n, Make.com, and Zapier
+What you get:
 
-## Premium AI Transformation Services
+- AI strategy and mission: why you use AI, what it should move, and what you say no to
+- Governance: roles, decision rights, risk assessment and policies that match the EU AI Act and GDPR
+- An operating model from idea to pilot to production, with clear owners and priorities
+- An enablement platform, typically in Microsoft (M365 Copilot, Copilot Studio, Power Platform, Agent 365, Entra and Purview), set up so people can build safely
+- Training for users and teams, matched to roles and maturity
+- Communication to leaders and staff, so everyone knows what is happening and why
+- Regular reporting to the executive team and the board
 
-### Executive Programs
-<article class="service-tier">
-  <h4>🎯 AI Leadership for C-Suite</h4>
-  <p>Strategic AI transformation programs for executive teams</p>
-  <ul>
-    <li>AI strategy workshops for leadership teams</li>
-    <li>Change management for AI adoption</li>
-    <li>ROI measurement and success metrics</li>
-    <li>Risk assessment and governance frameworks</li>
-  </ul>
-</article>
+The result is AI work with direction, ownership and pace, and a leadership team that decides on solid ground.
 
-<article class="service-tier">
-  <h4>📊 Data-Driven Decision Making</h4>
-  <p>Transform your organization's decision-making with AI insights</p>
-  <ul>
-    <li>Data strategy and infrastructure assessment</li>
-    <li>AI-powered analytics implementation</li>
-    <li>Executive dashboard development</li>
-    <li>Performance optimization programs</li>
-  </ul>
-</article>
+## Leadership workshops
 
-### Implementation Bootcamps
-<article class="service-tier">
-  <h4>🚀 Sales & Marketing AI Transformation</h4>
-  <p>Accelerate revenue growth with AI-powered sales and marketing</p>
-  <ul>
-    <li>Customer segmentation and targeting</li>
-    <li>Automated lead generation and scoring</li>
-    <li>Personalized customer experiences</li>
-    <li>Content generation and optimization</li>
-  </ul>
-</article>
+For executive teams, management groups and boards that want to move from talking about AI to using it.
 
-<article class="service-tier">
-  <h4>⚙️ Operations Excellence Through AI</h4>
-  <p>Streamline operations and reduce costs with intelligent automation</p>
-  <ul>
-    <li>Process automation and optimization</li>
-    <li>Predictive maintenance systems</li>
-    <li>Supply chain intelligence</li>
-    <li>Quality control automation</li>
-  </ul>
-</article>
+We start from your business priorities, and participants work hands-on with their own tasks. By the end of the day the leaders have tried the tools themselves and share a plan.
 
-<article class="service-tier">
-  <h4>🤖 AI Agent Development for Non-Coders</h4>
-  <p>Build powerful AI agents without technical expertise</p>
-  <ul>
-    <li>No-code AI agent workshops</li>
-    <li>Custom agent development</li>
-    <li>Integration with existing systems</li>
-    <li>Ongoing support and optimization</li>
-  </ul>
-</article>
+What you get:
 
-### Specialized Offerings
-- **1:1 Executive Coaching**: Personalized AI leadership development
-- **Implementation Teams**: Dedicated teams for complex AI projects
-- **Peer Executive Networks**: Connect with other AI-forward leaders
-- **[Agentic Live](/ai/agentic-live/)**: Bi-weekly sessions, webinars, and 1:1 coaching for agentic developers
+- A shared understanding of what AI can and cannot do in your business
+- Hands-on time with the tools you already have
+- Prioritised use cases tied to your strategic goals
+- Concrete next steps with owners and dates
 
-## Industry Experience
+## Training and upskilling
 
-Proven success across diverse industries:
-- **FinTech**: Regulatory compliance and risk management solutions
-- **Healthcare & Pharma**: Clinical data analysis and drug discovery acceleration
-- **Biotech**: Research optimization and laboratory automation
-- **Retail**: Customer intelligence and inventory optimization
-- **Transport**: Route optimization and predictive maintenance
-- **Telecom**: Network optimization and customer service automation
-- **Energy**: Smart grid management and demand forecasting
-- **Public Sector**: Citizen service improvement and operational efficiency
+From licence to habit. Programmes for users, teams and specialists, 70–80 percent hands-on and built on your own workflows and data.
 
-## International Reach
+What you get:
 
-Serving clients across:
-- 🇩🇰 **Denmark**: Local market expertise and Danish-language support
-- 🇳🇱 **Netherlands**: European AI regulation compliance
-- 🇮🇳 **India**: Scalable solutions for emerging markets
-- 🇬🇧 **United Kingdom**: Post-Brexit technology strategy
-- 🇺🇸 **United States**: Enterprise-scale implementations
-- 🇮🇹 **Italy**: Manufacturing and luxury goods optimization
+- Role-based programmes, from the first prompt to your own AI agents
+- An internal network of AI champions who spread the skills in their own departments
+- Guidelines for responsible everyday use
+- Documentation of AI literacy, which the EU AI Act has required since 2 February 2025
 
-## Business Impact Metrics
+See [courses and workshops](/ai/courses/) for the formats.
 
-Our clients typically achieve:
-- **+25% Revenue Growth** year-over-year through AI optimization
-- **-30% Operational Costs** within 12 months of implementation
-- **+200% Productivity Gains** output per full-time employee
-- **90%+ AI Tool Adoption** within 6 months across teams
+## AI architecture and platform
 
-## Key Differentiators
+From pilot to production, without losing control.
 
-### Practical Implementation Focus
-We don't just provide strategy—we build and deploy working solutions that deliver immediate value.
+Independent advice on architecture, platform choice and operations. Usually in the Microsoft ecosystem, with alternatives assessed where data, jurisdiction or price call for it.
 
-### SME/SMB Specialization  
-Unlike Fortune 500-focused consultancies, we understand the unique challenges and opportunities facing small to medium enterprises.
+Typical work: architecture reviews, use case design, pilots and evaluation, security principles, the choice between cloud and local language models, integration with your systems and data, and a model for operations and follow-up.
 
-### No-Code Emphasis
-Making AI accessible to everyone, not just technical teams, through intuitive no-code and low-code solutions.
+## Rapid prototyping
 
-### Continuous Learning Partnership
-Ongoing support and education rather than one-time engagements, ensuring long-term success.
+Through [BotTellMe](https://bottellme.com/) we build working solutions fast, so you can test them with users and the business before anyone writes a roadmap. Custom chatbots on your own knowledge, with data kept in the EU, are a common starting point.
 
-### Community Building
-Connect with peer networks and learn from other organizations on similar AI journeys.
+## Keynotes
 
-## Get Started
+Talks for conferences, leadership forums and company days on generative AI, AI agents, the EU AI Act and what AI does to work and roles. Always grounded in what I see in practice.
 
-Ready to transform your business with AI? 
+## Larger change programmes
+
+When AI is part of a wider change in leadership and collaboration, I work with my partners in [TryZone](https://tryzone.dk/), a network of senior consultants in leadership, collaboration and organisational change.
+
+## Get started
+
+Tell me briefly where you are, and I will suggest a first step with a fixed price before you book.
 
 <div class="hero-actions">
-  <a href="mailto:vinc@itu.dk" class="btn btn-primary">Schedule Consultation</a>
-  <a href="/ai/courses" class="btn btn-secondary">Explore Training</a>
+  <a href="mailto:vinc@itu.dk" class="btn btn-primary">Write to me</a>
+  <a href="/ai/courses/" class="btn btn-secondary">Courses and workshops</a>
 </div>
-
----
-
-*Service offerings are tailored to project scope and organizational size. Contact us for a custom proposal.*

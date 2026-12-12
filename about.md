@@ -2,110 +2,43 @@
 layout: page
 title: About
 permalink: /about/
-description: "Professional AI consultant and educator specializing in people-first artificial intelligence. Expert guidance for responsible AI implementation and ethical technology development."
-keywords: "AI consultant, AI educator, artificial intelligence expert, responsible AI, AI ethics, technology consultant"
+description: "Stefano Vincenti is a fractional Chief AI Officer, external lecturer at the IT University of Copenhagen and DIS, partner in TryZone and co-founder of BotTellMe."
+keywords: "Stefano Vincenti, fractional Chief AI Officer, AI advisor, AI agents, generative AI, IT University of Copenhagen, DIS, TryZone, BotTellMe"
 ---
 
-# About GenAI Coach
+Stefano Vincenti is a fractional Chief AI Officer who helps some of Scandinavia's best-known global brands put AI and AI agents to work in practice, where they create real business value. He brings more than 25 years in IT and digital transformation to the role. He is an external lecturer at the IT University of Copenhagen and DIS Study Abroad in Copenhagen, Denmark, where he teaches generative AI and AI agents. He is also a partner in TryZone and co-founder of BotTellMe. He writes about AI in practice at [stefanovincenti.substack.com](https://stefanovincenti.substack.com/).
 
-## Professional AI Consultant & Educator
+## Where strategy, practice and teaching meet
 
-GenAI Coach specializes in helping companies navigate AI complexity and accelerate digital product development through practical, people-first solutions.
+I work in three roles at once, and each one keeps the others honest.
 
-## Expertise & Approach
+As a fractional Chief AI Officer I help leadership teams with AI strategy, governance and adoption that holds up in daily operations. That includes setting up Microsoft's agentic platform (Agent 365, Copilot Studio, Power Platform and Microsoft Foundry) with guardrails, so citizen developers can build agents safely.
 
-### Core Competencies
-- **AI Strategy & Project Management**: End-to-end leadership from concept to deployment
-- **Prompt Engineering**: Optimizing LLM interactions for maximum business value
-- **Generative AI Implementation**: Practical applications of ChatGPT, Mistral, Gemini, and Claude
-- **No-Code AI Development**: Democratizing AI through accessible tools and platforms
+As a co-founder of BotTellMe I build and ship AI solutions myself. As a lecturer I teach what I have learned from both, and my students tell me quickly when it doesn't hold.
 
-### Technical Proficiency
-- **AI Tools**: ChatGPT, Mistral, Gemini, Claude
-- **RAG Systems**: Ollama, Python, Flowise
-- **Automation Platforms**: n8n, Make.com, Zapier
-- **Development**: React, Python, integration architectures
+Behind it are 25 years of business-critical IT, much of it in banking, payment infrastructure and critical infrastructure.
 
-## Danish Market Leadership
+## Roles
 
-### "Sæt strøm til din digitaliserings- og produktstrategi med kunstintelligens"
+- Fractional Chief AI Officer, enterprise clients
+- External lecturer, IT University of Copenhagen: Industrial Software Engineering (BSc) and AI courses through ITU Professional Courses
+- External lecturer, DIS Study Abroad
+- Partner, [TryZone](https://tryzone.dk/)
+- Co-founder, [BotTellMe](https://bottellme.com/)
+- Founder, [aitrainer.dk](https://aitrainer.dk/)
 
-Specialized presentations and materials developed for Danish companies focusing on:
-- **Practical AI Application**: Solutions for all company sizes
-- **Digital Product Strategy**: AI-powered product development
-- **Technical Implementation**: ChatGPT and generative AI integration
-- **Developer Education**: Programs for product developers with technical insight
+## What I believe about AI
 
-## Educational Innovation
+AI is only worth it when people use it in their daily work. Licences without habits are a cost.
 
-### IT University Course: "Digital Produktudvikling med AI-agenter"
-*September 11-12, 2024*
+Accountability stays with people. AI agents are identities: someone owns them, someone decides their rights, someone reviews them.
 
-Comprehensive 2-day intensive featuring:
-- **9 Participants** in 3 specialized groups
-- **Role-Based Learning**: Product/Business, Technical, and Facilitator tracks
-- **Hands-On Workshops**: Building actual AI agents solving real business problems
-- **Practical Tools**: n8n, Make, and Flowise for immediate implementation
-- **Real Deliverables**: Functional AI agents deployed by course completion
+Europe has a choice. When data, jurisdiction or price call for it, I look at European alternatives. The [EU AI tool guide](https://aitrainer.dk/eu-picker) on aitrainer.dk is free to use.
 
-### AI ProductLab Platform
-*In Development*
+## AI-assisted, human accountable
 
-Interactive learning platform with innovative features:
-- **Personalized Learning Paths**: Role-based content for business leaders, developers, and analysts
-- **AI Assistant Integration**: Built-in course assistant for real-time guidance
-- **Voice Interaction**: React-based platform with advanced voice capabilities
+I use AI tools for research, structure and language in my writing and analysis. I check the facts and I own the result.
 
-#### Sub-Applications:
-- **Agent Builder Studio**: Visual AI agent development environment
-- **Prompt Engineering Lab**: Interactive prompt optimization workspace
-- **Business Case Generator**: AI-powered ROI and use case development
-- **Ethics Simulator**: Scenario-based ethical AI decision training
-- **Integration Sandbox**: Safe environment for testing AI integrations
+## Get in touch
 
-## Philosophy & Values
-
-### People-First AI Development
-Technology should serve humanity, not the other way around. Every solution prioritizes human needs, ethical considerations, and transparent implementation.
-
-### Practical Over Theoretical
-Focus on working solutions that deliver immediate business value rather than abstract concepts or untested theories.
-
-### Accessibility & Inclusion
-Making advanced AI capabilities accessible to non-technical teams through no-code and low-code approaches.
-
-### Continuous Learning
-AI evolves rapidly—successful implementation requires ongoing education, adaptation, and community support.
-
-## Global Impact
-
-### International Client Portfolio
-Successfully serving organizations across Denmark, Netherlands, India, UK, USA, and Italy with culturally-aware, locally-relevant AI solutions.
-
-### Industry Versatility
-Deep experience across FinTech, Healthcare, Pharma, Biotech, Retail, Transport, Telecom, Energy, and Public Sector organizations.
-
-## Recognition & Results
-
-### Measurable Business Impact
-Client organizations consistently achieve:
-- 25%+ revenue growth through AI optimization
-- 30% operational cost reduction within 12 months
-- 200%+ productivity improvements per employee
-- 90%+ AI tool adoption rates within 6 months
-
-### Thought Leadership
-Regular speaking engagements, educational content creation, and open-source contributions to the AI education community.
-
-## Connect
-
-Ready to explore how AI can transform your organization?
-
-- **Professional Consultation**: [Schedule a call](mailto:vinc@itu.dk)
-- **Educational Content**: [Explore courses and resources](/ai/courses)
-- **Community**: [Join our learning community](/ai/community)
-- **Open Source**: [Contribute on GitHub](https://github.com/genai-coach/ai)
-
----
-
-*Building the future of AI, one ethical implementation at a time.*
+Write to [vinc@itu.dk](mailto:vinc@itu.dk) or find me on [LinkedIn](https://www.linkedin.com/in/stefanovincenti/).
